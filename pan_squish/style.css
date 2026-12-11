@@ -1,0 +1,253 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f2d8;
+    color: black;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    padding: 20px;
+    background: black;
+    color: rgb(200, 200, 189);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cabecalho h1 {
+    margin: 0;
+}
+
+.usuario {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* MENU E CONTEÚDO */
+
+.container {
+    display: flex;
+    align-items: flex-start;
+}
+
+aside {
+    background: rgb(245, 220, 230);
+    border-radius: 20px;
+    margin: 20px;
+    width: 200px;
+    flex-shrink: 0;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+
+    /* Transição do efeito hover */
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #d98bab;
+    color: white;
+}
+
+main {
+    padding: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* CARTÕES */
+
+.cartoes {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.cartao {
+    background: #f5dce6;
+    padding: 20px;
+    border-radius: 15px;
+
+    /* Mantém os cartões com tamanhos padronizados */
+    flex: 1 1 180px;
+    max-width: 450px;
+    min-height: 140px;
+}
+
+.cartao h3 {
+    color: #75445b;
+}
+
+.cartao p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #75445b;
+}
+
+/* GRÁFICO */
+
+.grafico {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+    width: 600px;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.produto {
+    margin-bottom: 15px;
+}
+
+.barra {
+    background: #f5dce6;
+    height: 18px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.preenchimento {
+    background: #d98bab;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* TAMANHOS DAS BARRAS */
+
+.segunda {
+    width: 65%;
+}
+
+.terca {
+    width: 40%;
+}
+
+.quarta {
+    width: 100%;
+}
+
+.quinta {
+    width: 25%;
+}
+
+.sexta {
+    width: 85%;
+}
+
+.sabado {
+    width: 55%;
+}
+
+.domingo {
+    width: 35%;
+}
+
+
+
+.pedidos {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+    width: 600px;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: auto;
+    overflow-x: auto;
+}
+
+.pedidos table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pedidos th,
+.pedidos td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #f5dce6;
+}
+
+.pedidos th {
+    background: #f5dce6;
+    color: #75445b;
+}
+
+
+
+footer {
+    background: black;
+    color: #f8f2d8;
+    padding: 15px;
+    text-align: center;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    aside {
+        width: auto;
+        align-self: stretch;
+    }
+
+    main {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .grafico,
+    .pedidos {
+        width: 100%;
+    }
+
+    .cartoes {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .cartao {
+        flex: 1 1 180px;
+    }
+
+    .usuario {
+        gap: 10px;
+    }
+}
